@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive JS Quiz</title>
+    <!-- Link to external stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="quiz-container" id="quiz-box">
+        <!-- Quiz Screen -->
+        <div id="quiz-screen">
+            <div class="progress" id="progress-text">Question 1 of 4</div>
+            <h2 id="question-text">Loading question...</h2>
+            <div id="options-container" class="options-list"></div>
+            <button id="next-btn" class="action-btn">Next Question</button>
+        </div>
+
+        <!-- Results Screen -->
+        <div id="results-screen" class="results-screen" style="display: none;">
+            <h2>Quiz Completed!</h2>
+            <div class="score-badge" id="final-score">0/0</div>
+            <div class="feedback-text" id="feedback-message"></div>
+            <button id="restart-btn" class="action-btn" style="display: block;">Try Again</button>
+        </div>
+    </div>
+
+    <!-- Link to external script execution -->
+    <script src="app.js"></script>
+</body>
+</html>
